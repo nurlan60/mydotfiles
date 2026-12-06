@@ -6,21 +6,10 @@ local autocmd = vim.api.nvim_create_autocmd
 
 local NORMAL_LAYOUT, get_command, change_command
 
-local os_name = vim.loop.os_uname().sysname
+NORMAL_LAYOUT = "English(US)"
 
-if os_name == "Linux" then
-	NORMAL_LAYOUT = "English(US)"
-	get_command = "umbriel keyboard-layouts | grep '\*' | tr -d '* '"
-	change_command = "umbriel msg action keyboard-layout-next"
-elseif os_name == "Darwin" then
-	NORMAL_LAYOUT = "com.apple.keylayout.ABC"
-	get_command = "macime"
-	change_command = "macime"
-elseif os_name == "Windows_NT" then
-	NORMAL_LAYOUT = "1033"
-	get_command = "im-select.exe"
-	change_command = "im-select.exe"
-end
+get_command = "umbriel keyboard-layouts | grep '*' | tr -d '* '"
+change_command = "umbriel msg action keyboard-layout-next"
 
 local get_current_layout = function()
 	local file = io.popen(get_command)
@@ -29,13 +18,9 @@ local get_current_layout = function()
 	return output
 end
 
-local change_layout = function(layout)
-	vim.fn.jobstart(string.format(change_command .. " %s", layout))
-end
-
 local manage_layout = function(current_layout, layout_to_change)
 	if current_layout ~= layout_to_change then
-		change_layout(layout_to_change)
+		vim.fn.jobstart(change_command)
 	end
 end
 
@@ -91,4 +76,3 @@ function M.setup()
 end
 
 return M
-

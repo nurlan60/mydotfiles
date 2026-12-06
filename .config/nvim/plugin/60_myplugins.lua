@@ -17,9 +17,6 @@ if os_name == "Darwin" then
 		socket = {
 			enabled = true, -- Enable `macimed` launchd service for blazing faster switching
 		},
-		-- exclude = {
-		-- 	filetype = { "TelescopePrompt", "snacks_picker_input", "neo-tree-popup", "neo-tree-filter" }, -- Exclude specific filetypes
-		-- },
 	})
 else
 	-- vim.cmd("packadd kbswitch.nvim")
@@ -29,10 +26,9 @@ end
 --- Typst
 -----------------------------------------------
 add({ "https://github.com/chomosuke/typst-preview.nvim" })
-require 'typst-preview'.setup {
-  formatterMode = "typstyle", -- or "typstfmt"
-  formatterProseWrap = true, -- wrap lines in content mode
-  formatterPrintWidth = 80,  -- limit line length to 80 if possible
-  formatterIndentSize = 4,   -- indentation width
-}
-
+require("typst-preview").setup({
+	formatterMode = "typstyle", -- or "typstfmt"
+	formatterProseWrap = true, -- wrap lines in content mode
+	formatterPrintWidth = 80, -- limit line length to 80 if possible
+	formatterIndentSize = 4, -- indentation width
+})
