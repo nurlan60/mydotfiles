@@ -56,6 +56,7 @@ alias gcredential="git config credential.helper store"
 
 # os-dependent aliases
 if [[ `uname` == "Darwin" ]]; then
+  alias codex-work='CODEX_HOME="$HOME/.codex-work" codex'
   alias gpt="open -n --env "CODEX_HOME=$HOME/.codex-work" -a ChatGPT"
   alias python="/opt/homebrew/bin/python3"
   alias pip="/opt/homebrew/bin/pip3"
