@@ -9,9 +9,9 @@ local NORMAL_LAYOUT, get_command, change_command
 local os_name = vim.loop.os_uname().sysname
 
 if os_name == "Linux" then
-	NORMAL_LAYOUT = "0"
-	get_command = "niri msg -j keyboard-layouts | jq '.current_idx'"
-	change_command = "niri msg action switch-layout"
+	NORMAL_LAYOUT = "English(US)"
+	get_command = "umbriel keyboard-layouts | grep '\*' | tr -d '* '"
+	change_command = "umbriel msg action keyboard-layout-next"
 elseif os_name == "Darwin" then
 	NORMAL_LAYOUT = "com.apple.keylayout.ABC"
 	get_command = "macime"

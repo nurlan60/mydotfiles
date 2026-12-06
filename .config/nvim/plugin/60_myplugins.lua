@@ -22,8 +22,8 @@ if os_name == "Darwin" then
 		-- },
 	})
 else
-	vim.cmd("packadd kbswitch.nvim")
-	require("kbswitch").setup({})
+	-- vim.cmd("packadd kbswitch.nvim")
+	-- require("kbswitch").setup({})
 end
 -----------------------------------------------
 --- Typst

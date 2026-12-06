@@ -2,10 +2,11 @@ local viewer, opt
 local os_name = vim.loop.os_uname().sysname
 
 if os_name == "Linux" then
-	viewer = "zathura"
+  viewer = "npdf" 
+	-- viewer = "zathura"
 	opt = { "--synctex-forward", "%l:1:%f", "%p" }
 elseif os_name == "Darwin" then
-	viewer = "/Applications/Skim.app/Contents/SharedSupport/displayline"
+	viewer = "/Applications/Skim.app/Contents/SharedSuiewpport/displayline"
 	opt = { "-b", "-g", "%l", "%p", "%f" }
 elseif os_name == "Windows_NT" then
 	viewer = ""
