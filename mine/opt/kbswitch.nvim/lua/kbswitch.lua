@@ -9,7 +9,7 @@ local NORMAL_LAYOUT, get_command, change_command
 NORMAL_LAYOUT = "English(US)"
 
 get_command = "umbriel keyboard-layouts | grep '*' | tr -d '* '"
-change_command = "umbriel msg action keyboard-layout-next"
+change_command = "umbriel msg keyboard-layout-next"
 
 local get_current_layout = function()
 	local file = io.popen(get_command)
