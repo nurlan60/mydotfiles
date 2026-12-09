@@ -32,3 +32,13 @@ require("typst-preview").setup({
 	formatterPrintWidth = 80, -- limit line length to 80 if possible
 	formatterIndentSize = 4, -- indentation width
 })
+------------------------------------------------
+--- Vimtex
+-----------------------------------------------
+add({ "https://github.com/lervag/vimtex" })
+vim.g.vimtex_view_method = "galley"
+vim.g.vimtex_compiler_latexmk = {
+	executable = "texres",
+	callback = 0,
+}
+vim.g.vimtex_compiler_latexmk_engines = { _ = "" }
