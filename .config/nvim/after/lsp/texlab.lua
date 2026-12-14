@@ -16,7 +16,8 @@ return {
 			build = {
 				executable = "texres",
 				args = { "-verbose", "-synctex=1", "-interaction=nonstopmode", "-file-line-error", "%f" },
-				onSave = true,
+				-- onSave = true,
+				onSave = false,
 				forwardSearchAfter = true,
 			},
 			forwardSearch = {
