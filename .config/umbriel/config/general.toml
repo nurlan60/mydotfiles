@@ -3,7 +3,10 @@
 # But here is mostly defaults 
 
 [general]
-autostart = ["noctalia", "foot --server"]
+autostart = [
+  "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP",
+  "noctalia", "foot --server"
+  ]
 mod_key = "Super"
 xwayland = true
 xwayland_native_resolution = true
