@@ -17,3 +17,6 @@ focus_on_activate = false
 attach_modal_dialogs = true
 honor_restored_maximize = false
 
+[events]
+lid_close = "umbriel msg dpms-off eDP-1"
+lid_open = "umbriel msg dpms-on eDP-1"
