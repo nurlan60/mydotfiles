@@ -52,15 +52,15 @@ now_if_args(function()
   -- for the installation to finish before opening a file for added language(s).
   local languages = {
     -- These are already pre-installed with Neovim. Used as an example.
+    'diff',
     'lua',
-    'vimdoc',
     'markdown',
+    'vimdoc',
     -- Add here more languages with which you want to use tree-sitter
     -- To see available languages:
     -- - Execute `:=require('nvim-treesitter').get_available()`
     -- - Visit 'SUPPORTED_LANGUAGES.md' file at
     --   https://github.com/nvim-treesitter/nvim-treesitter/blob/main
-    'typst',
   }
   local isnt_installed = function(lang)
     return #vim.api.nvim_get_runtime_file('parser/' .. lang .. '.*', false) == 0
@@ -104,11 +104,9 @@ now_if_args(function()
   -- the rules provided by 'nvim-lspconfig'.
   -- Use `:h vim.lsp.config()` or 'after/lsp/' directory to configure servers.
   -- Uncomment and tweak the following `vim.lsp.enable()` call to enable servers.
-  vim.lsp.enable({
-    -- For example, if `lua-language-server` is installed, use `'lua_ls'` entry
-    "texlab",
-    "tinymist",
-  })
+  -- vim.lsp.enable({
+  --   -- For example, if `lua-language-server` is installed, use `'lua_ls'` entry
+  -- })
 end)
 
 -- Formatting =================================================================
@@ -133,12 +131,7 @@ later(function()
     },
     -- Map of filetype to formatters
     -- Make sure that necessary CLI tool is available
-    formatters_by_ft = { 
-      lua = { 'stylua' },
-			tex = { "tex-fmt" },
-      typst = { "typstyle" },
-    },
-  format_on_save = {},
+    -- formatters_by_ft = { lua = { 'stylua' } },
   })
 end)
 
