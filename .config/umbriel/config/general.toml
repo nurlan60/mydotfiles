@@ -5,7 +5,7 @@
 [general]
 autostart = [
   "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP",
-  "noctalia", "foot --server"
+  "noctalia"
   ]
 mod_key = "Super"
 xwayland = true
