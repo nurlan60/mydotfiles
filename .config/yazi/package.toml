@@ -1,16 +1,16 @@
 [[plugin.deps]]
 use = "yazi-rs/plugins:chmod"
-rev = "bebf713"
+rev = "a2dbdf0"
 hash = "87472b05a8c420100f6a2b9cde1e7746"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:mount"
-rev = "bebf713"
+rev = "a2dbdf0"
 hash = "87c6735e90fec4b6d8aca02451dde8a6"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:toggle-pane"
-rev = "bebf713"
+rev = "a2dbdf0"
 hash = "5b2fbef7d1513ce38ff72623a071a5e"
 
 [[plugin.deps]]
@@ -20,7 +20,7 @@ hash = "522db0412d7839c8c343f9c733713d24"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:diff"
-rev = "bebf713"
+rev = "a2dbdf0"
 hash = "14558d2829c0aa05e99c57de8f74d199"
 
 [[plugin.deps]]
@@ -35,13 +35,13 @@ hash = "b51195fb14479a22751230b638830097"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:piper"
-rev = "bebf713"
+rev = "a2dbdf0"
 hash = "d1e0499cae5f3aeb628c267616d4b682"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:rclone"
-rev = "bebf713"
-hash = "d90f6cb63c55608b37952818ea8327f0"
+rev = "a2dbdf0"
+hash = "34367e39c235cc63e6ed4712d08873d5"
 
 [[plugin.deps]]
 use = "jaam8/wise-enter"
@@ -50,7 +50,7 @@ hash = "f35a1a045c1dd63160fcfb62b9cb082a"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:compress"
-rev = "bebf713"
+rev = "a2dbdf0"
 hash = "e360c7d4f40ecd5d4926dd8f5bca4774"
 
 [[flavor.deps]]
