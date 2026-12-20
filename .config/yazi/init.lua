@@ -19,6 +19,7 @@ require("whoosh"):setup({
 		{ tag = "Documents",  path = "~/Documents", key = "o" },
 		{ tag = "rpi",  path = "sftp://rpi",  key = "p" },
 		{ tag = "rog",  path = "sftp://rog",  key = "r" },
+		{ tag = "asus",  path = "sftp://asus",  key = "a" },
 		{ tag = "mac",  path = "sftp://mac",  key = "m" },
 		{ tag = "mini", path = "sftp://mini", key = "h" },
     { tag = "work", path = "sftp://work", key = "w" },
