@@ -1,0 +1,5 @@
+#!/bin/zsh
+echo "Copying Narxoz to PCloud"
+rclone copy "/Users/nurlan/OneDrive - Некоммерческое Акционерное Общество Университет Нархоз" pcloud:/Narxoz --exclude ".Trash/**" --exclude ".DS_Store"
+echo "Done"
+

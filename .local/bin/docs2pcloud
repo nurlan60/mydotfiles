@@ -1,0 +1,9 @@
+#!/bin/zsh
+echo "Copyng Documents to PCloud"
+rclone copy ~/Documents pcloud:/"My Documents"
+
+echo "Copying Documents to PSpace"
+rclone copy ~/Documents pspace: --exclude ".Trash/**" --exclude ".DS_Store"
+echo "Done"
+
+
