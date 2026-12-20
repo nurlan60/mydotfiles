@@ -4,7 +4,7 @@
 # Follows https://docs.noctalia.dev/umbriel/keybinds/
 
 [keybinds]
-"Mod+Return" = { action = "spawn footclient", repeat = false }
+"Mod+Return" = { action = "spawn rex-rune", repeat = false }
 "Mod+B" = { action = "spawn firefox", repeat = false }
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+E" = { action ="spawn luciole", repeat = false }
