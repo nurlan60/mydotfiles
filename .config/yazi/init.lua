@@ -17,6 +17,7 @@ require("whoosh"):setup({
 		{ tag = "yazi",       path = "~/.config/yazi", key = "y" },
 		{ tag = "nvim",       path = "~/.config/nvim", key = "v" },
 		{ tag = "Documents",  path = "~/Documents", key = "o" },
+		{ tag = "desk",  path = "sftp://desk",  key = "k" },
 		{ tag = "rpi",  path = "sftp://rpi",  key = "p" },
 		{ tag = "rog",  path = "sftp://rog",  key = "r" },
 		{ tag = "asus",  path = "sftp://asus",  key = "a" },
