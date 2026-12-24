@@ -65,6 +65,11 @@ if [[ `uname` == "Darwin" ]]; then
   source $(brew --prefix)/opt/antidote/share/antidote/antidote.zsh
 else 
   source /usr/share/zsh-antidote/antidote.zsh
+  # >>> tex-suite >>>
+  export PATH='/home/nurlan/.local/bin':"$PATH"
+  export TEX_SUITE_DATA='/home/nurlan/.local/share/tex-suite'
+  export TEXMFLOCAL='/home/nurlan/.local/share/tex-suite/texmf'
+  # <<< tex-suite <<<
   if [[ -z "$UMBRIEL_SOCKET" ]]; then
     local runtime_dir="${XDG_RUNTIME_DIR:-/run/user/$UID}"
     # (N) — не выдавать ошибку, если файлов нет; (om) — сортировать от самого свежего к старому
@@ -151,8 +156,3 @@ fi
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
-# >>> tex-suite >>>
-export PATH='/home/nurlan/.local/bin':"$PATH"
-export TEX_SUITE_DATA='/home/nurlan/.local/share/tex-suite'
-export TEXMFLOCAL='/home/nurlan/.local/share/tex-suite/texmf'
-# <<< tex-suite <<<
