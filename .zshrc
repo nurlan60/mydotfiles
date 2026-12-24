@@ -142,3 +142,8 @@ fi
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
+# >>> tex-suite >>>
+export PATH='/home/nurlan/.local/bin':"$PATH"
+export TEX_SUITE_DATA='/home/nurlan/.local/share/tex-suite'
+export TEXMFLOCAL='/home/nurlan/.local/share/tex-suite/texmf'
+# <<< tex-suite <<<
