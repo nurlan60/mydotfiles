@@ -4,8 +4,8 @@
 
 [general]
 autostart = [
-  "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP UMBRIEL_SOCKET",
-  "noctalia", "systemctl --user restart rex.service"
+  "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP",
+  "noctalia"
   ]
 mod_key = "Super"
 xwayland = true
