@@ -70,15 +70,6 @@ else
   export TEX_SUITE_DATA='/home/nurlan/.local/share/tex-suite'
   export TEXMFLOCAL='/home/nurlan/.local/share/tex-suite/texmf'
   # <<< tex-suite <<<
-  if [[ -z "$UMBRIEL_SOCKET" ]]; then
-    local runtime_dir="${XDG_RUNTIME_DIR:-/run/user/$UID}"
-    # (N) — не выдавать ошибку, если файлов нет; (om) — сортировать от самого свежего к старому
-    local socks=($runtime_dir/umbriel-*.sock(Nom))
-    if (( ${#socks} > 0 )); then
-      export UMBRIEL_SOCKET="$socks[1]"
-      export WAYLAND_DISPLAY="${${socks[1]:t:r}#umbriel-}"
-    fi
-  fi
 fi   
 
 # nnn helper
