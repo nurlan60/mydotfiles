@@ -16,4 +16,8 @@ if [[ `uname` == "Darwin" ]]; then
   export PKG_CONFIG_PATH="/opt/homebrew/opt/libarchive/lib/pkgconfig"
 else
   export PATH="/home/nurlan/.local/bin:$PATH"
+  # >>> tex-suite >>>
+  export TEX_SUITE_DATA='/home/nurlan/.local/share/tex-suite'
+  export TEXMFLOCAL='/home/nurlan/.local/share/tex-suite/texmf'
+  # <<< tex-suite <<<
 fi
