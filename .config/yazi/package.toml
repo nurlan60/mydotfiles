@@ -39,11 +39,6 @@ rev = "67cefda"
 hash = "d1e0499cae5f3aeb628c267616d4b682"
 
 [[plugin.deps]]
-use = "yazi-rs/plugins:rclone"
-rev = "67cefda"
-hash = "34367e39c235cc63e6ed4712d08873d5"
-
-[[plugin.deps]]
 use = "jaam8/wise-enter"
 rev = "341f289"
 hash = "f35a1a045c1dd63160fcfb62b9cb082a"
